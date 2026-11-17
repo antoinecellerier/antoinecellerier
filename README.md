@@ -9,7 +9,7 @@
 
 ### Lab & hardware tooling
 
-* [dmm-tools](https://github.com/antoinecellerier/dmm-tools) - Multimeter logging and graphing app for Linux, Windows, macOS and Raspberry Pi. Works with UNI-T, ZOYI/ZOTEK, ANENG, Brymen, EEVblog, OWON and Voltcraft multimeters and clamp meters over USB and Bluetooth. Open-source GUI and CLI.
+* [dmm-tools](https://github.com/antoinecellerier/dmm-tools) - Multimeter logging and graphing app for Linux, Windows, macOS, Raspberry Pi and Android. Works with UNI-T, ZOYI/ZOTEK, ANENG, Brymen, EEVblog, OWON and Voltcraft multimeters and clamp meters over USB and Bluetooth. Open-source GUI and CLI.
 
 ### Games
 
