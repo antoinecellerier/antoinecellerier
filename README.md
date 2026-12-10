@@ -1,6 +1,7 @@
 ### Audio & Linux desktop
 * [speaker-tuning-to-easyeffects](https://github.com/antoinecellerier/speaker-tuning-to-easyeffects) - Convert OEM Dolby Atmos speaker tuning data to EasyEffects presets or PipeWire filter-chains, so Linux gets the sound the hardware was tuned for.
 * [gnome-camera-controls-extension](https://github.com/antoinecellerier/gnome-camera-controls-extension) - GNOME Shell extension that surfaces v4l2 camera controls (exposure, brightness, white balance, auto-exposure…) in the top panel while the camera is actually in use. WirePlumber-driven live detection.
+* [gnome-videomic-ntg-extension](https://github.com/antoinecellerier/gnome-videomic-ntg-extension) - GNOME Shell extension to control a RØDE VideoMic NTG.
 
 ### E-ink displays
 * [librespot-epd-nowplaying](https://github.com/antoinecellerier/librespot-epd-nowplaying) - Naive "now playing" e-paper display driven by librespot on a Raspberry Pi.
